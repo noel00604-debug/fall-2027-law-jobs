@@ -333,5 +333,18 @@
     ],
     "date": "2026-11-27",
     "logged_at": "2026-11-27T06:53:12-05:00"
+  },
+  {
+    "new_ids": [],
+    "closed_ids": [],
+    "searches": 29,
+    "fetches": 20,
+    "sources_checked": 10,
+    "notes": "Full query bank run; no new verified in-zone entry-level postings; 5 tax postings re-verified.",
+    "errors": [
+      "goinhouse, hireheroes, bebee, Miami Beach governmentjobs fetches refused or inaccessible"
+    ],
+    "date": "2026-11-30",
+    "logged_at": "2026-11-30T06:51:55-05:00"
   }
 ]
