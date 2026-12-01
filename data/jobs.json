@@ -167,7 +167,7 @@
     "confidence": "verified",
     "notes": "Apply by email to Jose J. Arrojo, Chief Assistant State Attorney (JoseArrojo@MiamiSAO.com) with cover letter, resume, legal writing sample and salary requirements; separate from the entry-level trial ASA track you already applied to.",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-12-01",
     "status": "open"
   },
   {
@@ -236,7 +236,7 @@
     "confidence": "verified",
     "notes": "This is the only 'Department of Revenue' style attorney work in Miami-Dade (DOR child support legal work is handled by the SAO under contract); posting date unknown, confirm it is still open.",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-12-01",
     "status": "open"
   },
   {
@@ -329,7 +329,9 @@
     "notes": "Apply via guardianadlitem.org Career Opportunities mini application (select Miami-Dade) or email mini application and resume to C11.Apps@gal.fl.gov; hybrid after onboarding.",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-12",
-    "status": "open"
+    "status": "expired",
+    "closed_on": "2026-12-01",
+    "closed_reason": "application deadline passed"
   },
   {
     "id": "statewide-guardian-ad-litem-office-17th-senior-attorney-position-21013989-fort-lauderdale",
@@ -352,7 +354,9 @@
     "notes": "Email mini application and resume to C17.Apps@gal.fl.gov or apply via guardianadlitem.org (select Broward).",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-13",
-    "status": "open"
+    "status": "expired",
+    "closed_on": "2026-12-01",
+    "closed_reason": "application deadline passed"
   },
   {
     "id": "u-s-district-court-southern-district-of-law-clerk-announcement-2026-jds-26-fort-lauderdale",
@@ -731,7 +735,7 @@
     "confidence": "verified",
     "notes": "Locations Miami and Charlotte; EY early-careers Miami/Tax list pages render empty to scrapers, open in a browser to confirm status",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "status": "open"
   },
   {
@@ -754,7 +758,7 @@
     "confidence": "verified",
     "notes": "Offices Chicago, Miami, New York; not open to you this year (current Tax LLM students only), but if you enroll in the UM Tax LLM in 2027-28 the equivalent posting should appear around Oct 2027; Baker McKenzie Miami tax associate postings are otherwise 3+ years",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "status": "open"
   },
   {
@@ -1308,7 +1312,7 @@
     "confidence": "verified",
     "notes": "Miami and Plantation are both listed. You apply on USAJOBS with a two-page resume, transcript, 5 to 10 page writing sample and class rank or GPA proof. Tax LL.M. students use the separate GS-12 announcement CCCM-26-13078114-HON.",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "status": "open"
   },
   {
@@ -1841,7 +1845,7 @@
     "confidence": "verified",
     "notes": "Miami and Plantation are both listed. This is the summer path that fits a spring 2027 graduate starting the Tax LL.M. You apply on USAJOBS with a two-page resume, transcript, proof of enrollment and a 5 to 10 page writing sample. Apply to the Honors Program Law Clerk announcement too.",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "status": "open"
   },
   {

@@ -346,5 +346,18 @@
     ],
     "date": "2026-11-30",
     "logged_at": "2026-11-30T06:51:55-05:00"
+  },
+  {
+    "new_ids": [],
+    "closed_ids": [],
+    "searches": 30,
+    "fetches": 42,
+    "sources_checked": 14,
+    "notes": "Query bank run (tax 13, other 17). Tax hits were 3+ year roles or already on file; nothing new added. 6 postings re-verified.",
+    "errors": [
+      "Fetch refused or blocked: Akerman portal, LawCruit, ZipRecruiter, Deloitte, Indeed, LinkedIn, GT gobiglaw listing, Kaufman Rossin Workable, BPB, Moffa"
+    ],
+    "date": "2026-12-01",
+    "logged_at": "2026-12-01T06:49:21-05:00"
   }
 ]
