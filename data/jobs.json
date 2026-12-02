@@ -1429,7 +1429,7 @@
     "confidence": "verified",
     "notes": "Work includes tax memos and gift, estate and GST tax returns. Florida Bar admission or prompt licensing is expected, so this fits a post-bar start. Send resume, transcript and writing sample.",
     "first_seen": "2026-11-11",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-02",
     "status": "open"
   },
   {
@@ -1917,6 +1917,29 @@
     "notes": "Open until filled. The start is April 2027, before your May graduation, so ask the chambers whether it could move to after the bar. Email cover letter, resume, transcripts, references and a writing sample to Sanchez@flsd.uscourts.gov with subject Law Clerk Application.",
     "first_seen": "2026-11-26",
     "last_seen": "2026-11-26",
+    "status": "open"
+  },
+  {
+    "id": "bilzin-sumberg-baena-price-and-axelrod-l-junior-land-use-associate-miami",
+    "employer": "Bilzin Sumberg Baena Price & Axelrod LLP",
+    "title": "Junior Land Use Associate",
+    "city": "Miami",
+    "county": "Miami-Dade",
+    "remote": false,
+    "employer_type": "law_firm",
+    "practice_area": "Land use and zoning",
+    "fit_rank": 2,
+    "level_note": "Lists 2 years of land use experience, 2+ years required, major firm or public sector experience preferred",
+    "start_timing": null,
+    "deadline": null,
+    "posted": "2026-07-07",
+    "salary": null,
+    "url": "https://www.bilzin.com/careers/current-opportunities/junior-land-use-associate",
+    "source": "Bilzin Sumberg current opportunities page",
+    "confidence": "verified",
+    "notes": "You would need 2 years of land use work, so this fits only if you have it from clerking or prior work. Send a resume and cover letter to Jessica Buchsbaum, Chief Legal Talent Officer.",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
     "status": "open"
   }
 ]

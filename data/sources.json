@@ -704,8 +704,8 @@
     "what_to_search": "attorney; associate; tax; law clerk within 30 miles of Miami (covers Fort Lauderdale); site refuses automated fetching, open in a browser",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-11-25",
-    "last_result": "Search returned no usable Miami results"
+    "last_checked": "2026-12-02",
+    "last_result": "Checked 2026-12-02 via search: no results returned for site query"
   },
   {
     "id": "lawjobs-com-alm",
@@ -752,8 +752,8 @@
     "what_to_search": "'Tax Consultant LLM', 'Tax Consultant Juris Doctor', 'Tax Intern JD'; look for Summer 2028 / Winter 2029 start postings and confirm Miami is in the office list and note the 'Recruiting for this role ends on' date",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-01",
-    "last_result": "Search showed only Summer 2027 JD tax intern (2L), no Miami post-grad role."
+    "last_checked": "2026-12-02",
+    "last_result": "Checked 2026-12-02: no Miami JD or LLM tax postings in search"
   },
   {
     "id": "pwc-us-job-search",
@@ -764,8 +764,8 @@
     "what_to_search": "'Tax JD Associate Summer/Fall 2027' and 2028 postings; check whether a Miami or Florida city variant appears; site blocks scripts, use a browser",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-01",
-    "last_result": "Search only; nothing new."
+    "last_checked": "2026-12-02",
+    "last_result": "Checked 2026-12-02: Miami Tax LLM Associate Summer/Fall 2027 posting ended 2026-09-26; no JD role"
   },
   {
     "id": "ey-us-early-careers",
@@ -776,8 +776,8 @@
     "what_to_search": "'JD/LLM' keyword; Miami location page https://usearlycareers.ey.com/location/miami-jobs/39053/6252001-4155751-4164138/4/1; also https://studentjobs.ey.com; pages render only in a browser",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-01",
-    "last_result": "Search found only Indirect Tax VAT analyst and SALT postings, nothing new JD/LLM."
+    "last_checked": "2026-12-02",
+    "last_result": "Checked 2026-12-02: only Tax 360 Career Residency Jan 2028 (Miami among locations, undergrad program); no JD role new"
   },
   {
     "id": "kpmg-us-careers-early-career",
@@ -812,8 +812,8 @@
     "what_to_search": "'Associate - Private Client Services - 2027/2028', 'Associate - State and Local Tax', Miami or Fort Lauderdale office (Tampa 2027 PCS associate posting seen)",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-01",
-    "last_result": "Fetched careers page: no Miami or Fort Lauderdale tax associate listing visible."
+    "last_checked": "2026-12-02",
+    "last_result": "Checked 2026-12-02: page loaded, no Miami tax attorney role seen"
   },
   {
     "id": "alvarez-and-marsal-tax-careers",
@@ -908,8 +908,8 @@
     "what_to_search": "Any 'Junior' associate or 'Tax, Trusts and Estates Associate' posting (July 2025 posting required LLM plus 3+ years); law students page https://www.bilzin.com/careers/career-audience/law-students-and-graduates",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-01",
-    "last_result": "Fetched: only Real Estate, CMBS, JV, Land Use (2+ yrs) roles, no tax or entry-level."
+    "last_checked": "2026-12-02",
+    "last_result": "Checked 2026-12-02: no tax or entry-level roles; Junior Land Use Associate (2+ yrs) added"
   },
   {
     "id": "shutts-and-bowen-attorney-portal",
@@ -968,8 +968,8 @@
     "what_to_search": "'Miami', 'Tax', 'Law Clerk'; the Private Capital Tax Law Clerk for Tax LLM students posts around October",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-01",
-    "last_result": "Private Capital Tax Law Clerk still live (LLM students)."
+    "last_checked": "2026-12-02",
+    "last_result": "Checked 2026-12-02: page loaded, Private Capital Tax Law Clerk already on file"
   },
   {
     "id": "hunton-andrews-kurth-careers",

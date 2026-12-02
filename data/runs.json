@@ -359,5 +359,20 @@
     ],
     "date": "2026-12-01",
     "logged_at": "2026-12-01T06:49:21-05:00"
+  },
+  {
+    "new_ids": [
+      "bilzin-sumberg-baena-price-and-axelrod-l-junior-land-use-associate-miami"
+    ],
+    "closed_ids": [],
+    "searches": 30,
+    "fetches": 36,
+    "sources_checked": 7,
+    "notes": "Full query bank run; no new tax postings; PwC Miami Tax LLM 2027 posting already ended Sept 26; re-verification mostly blocked (ultipro, Greenhouse rate limit, gobiglaw).",
+    "errors": [
+      "gobiglaw, ultipro, Greenhouse, Akerman, BPB and Moffa fetches blocked or refused; those postings left open"
+    ],
+    "date": "2026-12-02",
+    "logged_at": "2026-12-02T06:53:01-05:00"
   }
 ]
