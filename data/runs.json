@@ -374,5 +374,18 @@
     ],
     "date": "2026-12-02",
     "logged_at": "2026-12-02T06:53:01-05:00"
+  },
+  {
+    "new_ids": [],
+    "closed_ids": [],
+    "searches": 29,
+    "fetches": 40,
+    "sources_checked": 25,
+    "notes": "No new postings. Query bank run in full; IRS honors announcements close 2026-12-11.",
+    "errors": [
+      "Blocked or refused: BPB, Moffa, Akerman, gobiglaw, LinkedIn, bcgsearch, Deloitte job page, EY search page"
+    ],
+    "date": "2026-12-03",
+    "logged_at": "2026-12-03T06:54:54-05:00"
   }
 ]
