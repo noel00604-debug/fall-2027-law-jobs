@@ -387,5 +387,18 @@
     ],
     "date": "2026-12-03",
     "logged_at": "2026-12-03T06:54:54-05:00"
+  },
+  {
+    "new_ids": [],
+    "closed_ids": [],
+    "searches": 29,
+    "fetches": 23,
+    "sources_checked": 11,
+    "notes": "Query bank run in full; no new in-scope postings. Buchanan wealth role needs 3+ years and LLM, skipped.",
+    "errors": [
+      "GT, BPB, Workable, Deloitte, Morgan and Morgan, BCG, Lawjobs fetches blocked or refused"
+    ],
+    "date": "2026-12-04",
+    "logged_at": "2026-12-04T06:48:30-05:00"
   }
 ]

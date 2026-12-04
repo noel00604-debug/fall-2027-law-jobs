@@ -296,8 +296,8 @@
     "what_to_search": "'Honors Attorney Program (2027)', 'Law Clerk (Tax) - Honors', 'General Attorney (Tax) - Honors' with Miami or Plantation locations",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-03",
-    "last_result": "Both IRS honors announcements still open, deadline 2026-12-11."
+    "last_checked": "2026-12-04",
+    "last_result": "Search shows the Honors J.D. and LL.M. clerk announcements; J.D. one already on file."
   },
   {
     "id": "irs-office-of-chief-counsel-honors-program-page",
@@ -740,8 +740,8 @@
     "what_to_search": "Scan for 'recent graduate', '3L', 'post-bar', 'associate' posts from Miami boutiques (e.g., Jason A. Setchen, P.A. sought a recent UM grad or 3L); not reachable through this session's proxy, open in a browser; STU Symplicity is the school-side equivalent",
     "check_frequency": "weekly",
     "notes": null,
-    "last_checked": "2026-11-08",
-    "last_result": "seed research"
+    "last_checked": "2026-12-04",
+    "last_result": "Not reachable, skipped."
   },
   {
     "id": "deloitte-careers-search",
@@ -752,8 +752,8 @@
     "what_to_search": "'Tax Consultant LLM', 'Tax Consultant Juris Doctor', 'Tax Intern JD'; look for Summer 2028 / Winter 2029 start postings and confirm Miami is in the office list and note the 'Recruiting for this role ends on' date",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-03",
-    "last_result": "Search only: Tax Intern JD Summer 2027 requires graduation by 2028, not a fit for May 2027."
+    "last_checked": "2026-12-04",
+    "last_result": "Search showed Tax Intern JD Summer 2027 (364866); page could not be opened, not added."
   },
   {
     "id": "pwc-us-job-search",
@@ -764,8 +764,8 @@
     "what_to_search": "'Tax JD Associate Summer/Fall 2027' and 2028 postings; check whether a Miami or Florida city variant appears; site blocks scripts, use a browser",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-03",
-    "last_result": "Search only: no Miami Tax JD posting surfaced; Miami LLM posting on file is closed."
+    "last_checked": "2026-12-04",
+    "last_result": "Search only; Miami Tax LLM Associate Summer/Fall 2027 already on file."
   },
   {
     "id": "ey-us-early-careers",
@@ -776,8 +776,8 @@
     "what_to_search": "'JD/LLM' keyword; Miami location page https://usearlycareers.ey.com/location/miami-jobs/39053/6252001-4155751-4164138/4/1; also https://studentjobs.ey.com; pages render only in a browser",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-03",
-    "last_result": "Indirect Tax SALT JD/LLM Analyst Miami still live. Search shows Tax 360 analyst roles with Miami, not JD specific."
+    "last_checked": "2026-12-04",
+    "last_result": "Search only; no new Miami JD item beyond the one on file."
   },
   {
     "id": "kpmg-us-careers-early-career",
@@ -788,8 +788,8 @@
     "what_to_search": "'JD/LLM', 'Tax Associate' with Miami or Fort Lauderdale location filter; start seasons Summer/Fall 2027, Winter 2028, Summer/Fall 2028",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-03",
-    "last_result": "Search only: no current Miami JD posting surfaced."
+    "last_checked": "2026-12-04",
+    "last_result": "Search only; no Miami JD result with a current date."
   },
   {
     "id": "rsm-us-careers-workday",
@@ -800,8 +800,8 @@
     "what_to_search": "'Federal Tax Associate Fall 2027', 'International Tax Associate', 'State and Local Tax Associate' with Fort Lauderdale or Miami; API: POST https://rsm.wd1.myworkdayjobs.com/wday/cxs/rsm/RSMCareers/jobs",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-03",
-    "last_result": "Search only: no Miami or Fort Lauderdale tax JD associate posting surfaced."
+    "last_checked": "2026-12-04",
+    "last_result": "Search found no Fort Lauderdale or Miami RSM tax associate roles."
   },
   {
     "id": "andersen-careers",
@@ -872,8 +872,8 @@
     "what_to_search": "'Miami', 'Fort Lauderdale', 'Tax', 'Resident Attorney', 'Junior'; JSON API: POST https://gtlaw.wd1.myworkdayjobs.com/wday/cxs/gtlaw/GTLAW/jobs with {\"searchText\":\"Miami\"}; recruiting contacts at https://www.gtlaw.com/en/general/careers/law-students/us-law-students/recruiting-contacts",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-03",
-    "last_result": "Search only: Glassdoor GT Fort Lauderdale PWS posting still live (junior up to 4 years)."
+    "last_checked": "2026-12-04",
+    "last_result": "Workday search returned nothing; GT tax posting on file could not be opened."
   },
   {
     "id": "holland-and-knight-experienced-attorney-job-board-lawcruit",
@@ -896,8 +896,8 @@
     "what_to_search": "Filter Location = Miami or Fort Lauderdale; look for 'Tax Controversy Associate', 'Tax Associate' and any posting under 2 years (current Miami/FTL roles are Corporate Capital Markets, M&A/PE and Labor & Employment at 2+ years); hub https://www.akerman.com/en/people/careers/associate-careers.html",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-03",
-    "last_result": "Fetch refused, not checked."
+    "last_checked": "2026-12-04",
+    "last_result": "Not opened today; no new Akerman tax posting in searches."
   },
   {
     "id": "bilzin-sumberg-current-opportunities",
@@ -908,8 +908,8 @@
     "what_to_search": "Any 'Junior' associate or 'Tax, Trusts and Estates Associate' posting (July 2025 posting required LLM plus 3+ years); law students page https://www.bilzin.com/careers/career-audience/law-students-and-graduates",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-03",
-    "last_result": "Open: CMBS 6+ yrs, Junior Land Use 2 yrs (on file). No tax posting."
+    "last_checked": "2026-12-04",
+    "last_result": "Fetched: no law student or graduate openings; experienced posting is 6+ years."
   },
   {
     "id": "shutts-and-bowen-attorney-portal",
@@ -1232,7 +1232,7 @@
     "what_to_search": "Fall accounting career fair dates, Tax Talks schedule, employer list, Tax LLM career liaison contact",
     "check_frequency": "weekly",
     "notes": null,
-    "last_checked": "2026-11-27",
-    "last_result": "Fetched: page updated 2026-11-20, no new dates."
+    "last_checked": "2026-12-04",
+    "last_result": "Fetched, page last updated 2026-11-20, nothing new."
   }
 ]
