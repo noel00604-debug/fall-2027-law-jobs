@@ -400,5 +400,19 @@
     ],
     "date": "2026-12-04",
     "logged_at": "2026-12-04T06:48:30-05:00"
+  },
+  {
+    "new_ids": [],
+    "closed_ids": [],
+    "searches": 34,
+    "fetches": 24,
+    "sources_checked": 8,
+    "notes": "No new postings. Tax leads found were 3+ years (BCG, Zen, Buchanan). Re-verified 5 open postings.",
+    "errors": [
+      "GT tax junior and Nichols Cauley postings could not be opened (blocked), left open",
+      "Workable, bpbcpa, Moffa pages not fetchable"
+    ],
+    "date": "2026-12-07",
+    "logged_at": "2026-12-07T06:52:40-05:00"
   }
 ]

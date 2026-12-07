@@ -296,8 +296,8 @@
     "what_to_search": "'Honors Attorney Program (2027)', 'Law Clerk (Tax) - Honors', 'General Attorney (Tax) - Honors' with Miami or Plantation locations",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-04",
-    "last_result": "Search shows the Honors J.D. and LL.M. clerk announcements; J.D. one already on file."
+    "last_checked": "2026-12-07",
+    "last_result": "Searched: JD Honors clerk 886745900 still open (closes 2026-12-11); LL.M. honors clerk not for you; nothing new"
   },
   {
     "id": "irs-office-of-chief-counsel-honors-program-page",
@@ -764,8 +764,8 @@
     "what_to_search": "'Tax JD Associate Summer/Fall 2027' and 2028 postings; check whether a Miami or Florida city variant appears; site blocks scripts, use a browser",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-04",
-    "last_result": "Search only; Miami Tax LLM Associate Summer/Fall 2027 already on file."
+    "last_checked": "2026-12-07",
+    "last_result": "Searched: Miami Tax Associate Summer/Fall 2027 result seen but PwC pages blocked; Miami tax JD reqs reported off the board"
   },
   {
     "id": "ey-us-early-careers",
@@ -776,8 +776,8 @@
     "what_to_search": "'JD/LLM' keyword; Miami location page https://usearlycareers.ey.com/location/miami-jobs/39053/6252001-4155751-4164138/4/1; also https://studentjobs.ey.com; pages render only in a browser",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-04",
-    "last_result": "Search only; no new Miami JD item beyond the one on file."
+    "last_checked": "2026-12-07",
+    "last_result": "Searched: Miami SALT Transactions JD/LLM analyst still live; no new Miami JD tax posting"
   },
   {
     "id": "kpmg-us-careers-early-career",
@@ -788,8 +788,8 @@
     "what_to_search": "'JD/LLM', 'Tax Associate' with Miami or Fort Lauderdale location filter; start seasons Summer/Fall 2027, Winter 2028, Summer/Fall 2028",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-04",
-    "last_result": "Search only; no Miami JD result with a current date."
+    "last_checked": "2026-12-07",
+    "last_result": "Searched: SALT M&A JD Summer/Fall 2027 listed as Multiple Locations; Miami not confirmed, page does not render"
   },
   {
     "id": "rsm-us-careers-workday",
@@ -800,8 +800,8 @@
     "what_to_search": "'Federal Tax Associate Fall 2027', 'International Tax Associate', 'State and Local Tax Associate' with Fort Lauderdale or Miami; API: POST https://rsm.wd1.myworkdayjobs.com/wday/cxs/rsm/RSMCareers/jobs",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-04",
-    "last_result": "Search found no Fort Lauderdale or Miami RSM tax associate roles."
+    "last_checked": "2026-12-07",
+    "last_result": "Searched: only Tax Manager Family Office; no associate-level posting"
   },
   {
     "id": "andersen-careers",
@@ -812,8 +812,8 @@
     "what_to_search": "'Associate - Private Client Services - 2027/2028', 'Associate - State and Local Tax', Miami or Fort Lauderdale office (Tampa 2027 PCS associate posting seen)",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-03",
-    "last_result": "Careers page fetched, no Miami posting visible."
+    "last_checked": "2026-12-07",
+    "last_result": "Fetched: no Miami or Fort Lauderdale tax associate posting visible"
   },
   {
     "id": "alvarez-and-marsal-tax-careers",
@@ -872,8 +872,8 @@
     "what_to_search": "'Miami', 'Fort Lauderdale', 'Tax', 'Resident Attorney', 'Junior'; JSON API: POST https://gtlaw.wd1.myworkdayjobs.com/wday/cxs/gtlaw/GTLAW/jobs with {\"searchText\":\"Miami\"}; recruiting contacts at https://www.gtlaw.com/en/general/careers/law-students/us-law-students/recruiting-contacts",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-04",
-    "last_result": "Workday search returned nothing; GT tax posting on file could not be opened."
+    "last_checked": "2026-12-07",
+    "last_result": "Searched: no new results"
   },
   {
     "id": "holland-and-knight-experienced-attorney-job-board-lawcruit",
@@ -908,8 +908,8 @@
     "what_to_search": "Any 'Junior' associate or 'Tax, Trusts and Estates Associate' posting (July 2025 posting required LLM plus 3+ years); law students page https://www.bilzin.com/careers/career-audience/law-students-and-graduates",
     "check_frequency": "every run",
     "notes": null,
-    "last_checked": "2026-12-04",
-    "last_result": "Fetched: no law student or graduate openings; experienced posting is 6+ years."
+    "last_checked": "2026-12-07",
+    "last_result": "Fetched: only Junior Land Use Associate (already on file), CMBS, JV and Real Estate roles; no tax posting"
   },
   {
     "id": "shutts-and-bowen-attorney-portal",
