@@ -414,5 +414,18 @@
     ],
     "date": "2026-12-07",
     "logged_at": "2026-12-07T06:52:40-05:00"
+  },
+  {
+    "new_ids": [],
+    "closed_ids": [],
+    "searches": 29,
+    "fetches": 24,
+    "sources_checked": 9,
+    "notes": "Nothing new. Artau clerkships (JDS-24, JDS-25) are West Palm Beach duty station, out of zone. Tax hits were 3+ year or already on file.",
+    "errors": [
+      "gobiglaw, floridasalestax, bpbcpa, to.indeed.com links not fetchable; those postings left open unverified"
+    ],
+    "date": "2026-12-08",
+    "logged_at": "2026-12-08T06:45:16-05:00"
   }
 ]
