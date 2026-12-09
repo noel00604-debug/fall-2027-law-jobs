@@ -427,5 +427,19 @@
     ],
     "date": "2026-12-08",
     "logged_at": "2026-12-08T06:45:16-05:00"
+  },
+  {
+    "new_ids": [],
+    "closed_ids": [],
+    "searches": 32,
+    "fetches": 38,
+    "sources_checked": 10,
+    "notes": "Full query bank run, nothing new in zone. 5 tax postings re-verified.",
+    "errors": [
+      "gobiglaw GT junior tax page and Nichols Cauley ZipRecruiter page not fetchable, left open",
+      "CCLS PDF returned as image, not re-verified"
+    ],
+    "date": "2026-12-09",
+    "logged_at": "2026-12-09T06:47:30-05:00"
   }
 ]
