@@ -4,9 +4,9 @@ Dashboard: https://noel00604-debug.github.io/fall-2027-law-jobs/
 
 Agent link index (every source and open posting URL): https://noel00604-debug.github.io/fall-2027-law-jobs/links.html
 
-Entry-level and bar-pending attorney roles in Miami-Dade and Broward (Fort Lauderdale and south) for a 2027 start. Tax roles first, then everything else as one group: law firms, in-house, accounting firms, government, courts and public interest, with none of them ranked above the others. An agent refreshes this every weekday morning; this file was generated Dec 9, 2026, 6:47 AM ET.
+Entry-level and bar-pending attorney roles in Miami-Dade and Broward (Fort Lauderdale and south) for a 2027 start. Tax roles first, then everything else as one group: law firms, in-house, accounting firms, government, courts and public interest, with none of them ranked above the others. An agent refreshes this every weekday morning; this file was generated Dec 10, 2026, 6:52 AM ET.
 
-Open postings: 66 (tax 7, everything else 59). Programs tracked: 39. Runs logged: 24.
+Open postings: 65 (tax 6, everything else 59). Programs tracked: 39. Runs logged: 25.
 
 ## Deadlines in the next 30 days
 
@@ -19,7 +19,7 @@ Open postings: 66 (tax 7, everything else 59). Programs tracked: 39. Runs logged
 
 ## New in the last 7 days
 
-- [Bilzin Sumberg Baena Price & Axelrod LLP: Junior Land Use Associate](https://www.bilzin.com/careers/current-opportunities/junior-land-use-associate), Miami
+Nothing new this week.
 
 ## How it works
 

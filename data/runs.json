@@ -441,5 +441,20 @@
     ],
     "date": "2026-12-09",
     "logged_at": "2026-12-09T06:47:30-05:00"
+  },
+  {
+    "new_ids": [],
+    "closed_ids": [
+      "greenberg-traurig-llp-private-wealth-services-associate-fort-lauderdale-office-fort-lauderdale"
+    ],
+    "searches": 34,
+    "fetches": 24,
+    "sources_checked": 16,
+    "notes": "Query bank run in full; results were mostly aggregator pages, nothing new verifiable. Fonte Friz-Garcia immigration posting expired.",
+    "errors": [
+      "greenhouse, gobiglaw, floridasalestax, floridabar job pages not fetchable"
+    ],
+    "date": "2026-12-10",
+    "logged_at": "2026-12-10T06:52:29-05:00"
   }
 ]
