@@ -456,5 +456,22 @@
     ],
     "date": "2026-12-10",
     "logged_at": "2026-12-10T06:52:29-05:00"
+  },
+  {
+    "new_ids": [],
+    "closed_ids": [
+      "irs-office-of-chief-counsel-honors-program-law-clerk-j-d-students-gs-11-announcement-miami",
+      "irs-office-of-chief-counsel-summer-intern-legal-administrative-specialist-gs-9-annou-miami"
+    ],
+    "searches": 30,
+    "fetches": 30,
+    "sources_checked": 8,
+    "notes": "No new postings; tax and everything-else banks run (30 searches); PwC Miami Tax LLM already on file, program updated.",
+    "errors": [
+      "PwC Workday rate limited",
+      "Moffa and Akerman fetch refused"
+    ],
+    "date": "2026-12-14",
+    "logged_at": "2026-12-14T06:52:33-05:00"
   }
 ]

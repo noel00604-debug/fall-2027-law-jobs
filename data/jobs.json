@@ -735,7 +735,7 @@
     "confidence": "verified",
     "notes": "Locations Miami and Charlotte; EY early-careers Miami/Tax list pages render empty to scrapers, open in a browser to confirm status",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "status": "open"
   },
   {
@@ -758,7 +758,7 @@
     "confidence": "verified",
     "notes": "Offices Chicago, Miami, New York; not open to you this year (current Tax LLM students only), but if you enroll in the UM Tax LLM in 2027-28 the equivalent posting should appear around Oct 2027; Baker McKenzie Miami tax associate postings are otherwise 3+ years",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-12-10",
+    "last_seen": "2026-12-14",
     "status": "open"
   },
   {
@@ -1313,7 +1313,9 @@
     "notes": "Miami and Plantation are both listed. You apply on USAJOBS with a two-page resume, transcript, 5 to 10 page writing sample and class rank or GPA proof. Tax LL.M. students use the separate GS-12 announcement CCCM-26-13078114-HON.",
     "first_seen": "2026-11-08",
     "last_seen": "2026-12-10",
-    "status": "open"
+    "status": "expired",
+    "closed_on": "2026-12-14",
+    "closed_reason": "application deadline passed"
   },
   {
     "id": "u-s-district-court-southern-district-of-law-clerk-to-u-s-magistrate-judge-lauren-f-louis-ann-no-miami",
@@ -1516,14 +1518,14 @@
     "level_note": "Entry-level associate. Listing says you must be currently pursuing or have completed a Master of Laws in tax, so this fits after you start the LL.M.",
     "start_timing": "Summer/Fall 2027",
     "deadline": null,
-    "posted": null,
+    "posted": "2026-08-31",
     "salary": "$53,500 to $142,000 (range on listing)",
     "url": "https://www.goinhouse.com/jobs/615526184-miami-tax-llm-associate-summer-fall-2027-at-pwc",
     "source": "web_search (goinhouse mirror of PwC posting)",
     "confidence": "search_result",
     "notes": "Needs an LL.M. in progress or done, so check with PwC whether a 2027 admit to the Miami Tax LL.M. counts. I could not open the page, details come from the search result.",
     "first_seen": "2026-11-12",
-    "last_seen": "2026-11-12",
+    "last_seen": "2026-12-14",
     "status": "closed",
     "closed_on": "2026-11-23",
     "closed_reason": "PwC listing shows Job Posting End Date October 16, 2026 (search result snippet)"
@@ -1848,7 +1850,9 @@
     "notes": "Miami and Plantation are both listed. This is the summer path that fits a spring 2027 graduate starting the Tax LL.M. You apply on USAJOBS with a two-page resume, transcript, proof of enrollment and a 5 to 10 page writing sample. Apply to the Honors Program Law Clerk announcement too.",
     "first_seen": "2026-11-17",
     "last_seen": "2026-12-10",
-    "status": "open"
+    "status": "expired",
+    "closed_on": "2026-12-14",
+    "closed_reason": "application deadline passed"
   },
   {
     "id": "u-s-district-court-southern-district-of-law-clerk-announcement-2026-jds-27-miami",
@@ -1941,7 +1945,7 @@
     "confidence": "verified",
     "notes": "You would need 2 years of land use work, so this fits only if you have it from clerking or prior work. Send a resume and cover letter to Jessica Buchsbaum, Chief Legal Talent Officer.",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-14",
     "status": "open"
   }
 ]
