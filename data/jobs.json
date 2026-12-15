@@ -735,7 +735,7 @@
     "confidence": "verified",
     "notes": "Locations Miami and Charlotte; EY early-careers Miami/Tax list pages render empty to scrapers, open in a browser to confirm status",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "status": "open"
   },
   {
@@ -758,7 +758,7 @@
     "confidence": "verified",
     "notes": "Offices Chicago, Miami, New York; not open to you this year (current Tax LLM students only), but if you enroll in the UM Tax LLM in 2027-28 the equivalent posting should appear around Oct 2027; Baker McKenzie Miami tax associate postings are otherwise 3+ years",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-15",
     "status": "open"
   },
   {
@@ -1946,6 +1946,29 @@
     "notes": "You would need 2 years of land use work, so this fits only if you have it from clerking or prior work. Send a resume and cover letter to Jessica Buchsbaum, Chief Legal Talent Officer.",
     "first_seen": "2026-12-02",
     "last_seen": "2026-12-14",
+    "status": "open"
+  },
+  {
+    "id": "focil-legal-pllc-junior-immigration-attorney-miami",
+    "employer": "Focil Legal PLLC",
+    "title": "Junior Immigration Attorney",
+    "city": "Miami",
+    "county": "Miami-Dade",
+    "remote": false,
+    "employer_type": "law_firm",
+    "practice_area": "Immigration",
+    "fit_rank": 2,
+    "level_note": "Search result lists it as entry level, JD or LLM with admission in any US state; part-time 20 to 40 hours per week seen on one listing",
+    "start_timing": null,
+    "deadline": null,
+    "posted": null,
+    "salary": "$60,000 - $85,000 a year",
+    "url": "https://indeed.com/jobs?from=mobRdr&l=Miami%2C+FL&q=Immigration",
+    "source": "web_search: Indeed and Glassdoor listings",
+    "confidence": "search_result",
+    "notes": "You could not open the posting from here. Search the title on Indeed to confirm hours, bar admission needs and how to apply.",
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
     "status": "open"
   }
 ]
