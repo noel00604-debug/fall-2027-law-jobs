@@ -4,9 +4,9 @@ Dashboard: https://noel00604-debug.github.io/fall-2027-law-jobs/
 
 Agent link index (every source and open posting URL): https://noel00604-debug.github.io/fall-2027-law-jobs/links.html
 
-Entry-level and bar-pending attorney roles in Miami-Dade and Broward (Fort Lauderdale and south) for a 2027 start. Tax roles first, then everything else as one group: law firms, in-house, accounting firms, government, courts and public interest, with none of them ranked above the others. An agent refreshes this every weekday morning; this file was generated Dec 15, 2026, 6:50 AM ET.
+Entry-level and bar-pending attorney roles in Miami-Dade and Broward (Fort Lauderdale and south) for a 2027 start. Tax roles first, then everything else as one group: law firms, in-house, accounting firms, government, courts and public interest, with none of them ranked above the others. An agent refreshes this every weekday morning; this file was generated Dec 16, 2026, 6:52 AM ET.
 
-Open postings: 64 (tax 4, everything else 60). Programs tracked: 39. Runs logged: 27.
+Open postings: 66 (tax 5, everything else 61). Programs tracked: 39. Runs logged: 28.
 
 ## Deadlines in the next 30 days
 
@@ -16,6 +16,8 @@ Open postings: 64 (tax 4, everything else 60). Programs tracked: 39. Runs logged
 
 ## New in the last 7 days
 
+- TAX [Direct Counsel (recruiter, client firm unnamed): Junior / Mid-Level Tax & Private Wealth Associate Attorney](https://www.ziprecruiter.com/Jobs/Offshore-Attorney/--in-Florida), Miami
+- [Crescent Heights: Junior In House Counsel](https://www.indeed.com/cmp/Crescent-Heights/jobs), Miami
 - [Focil Legal PLLC: Junior Immigration Attorney](https://indeed.com/jobs?from=mobRdr&l=Miami%2C+FL&q=Immigration), Miami
 
 ## How it works

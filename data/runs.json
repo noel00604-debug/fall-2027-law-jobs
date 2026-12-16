@@ -488,5 +488,21 @@
     ],
     "date": "2026-12-15",
     "logged_at": "2026-12-15T06:50:40-05:00"
+  },
+  {
+    "new_ids": [
+      "direct-counsel-recruiter-client-firm-unn-junior-mid-level-tax-and-private-wealth-associate-attorn-miami",
+      "crescent-heights-junior-in-house-counsel-miami"
+    ],
+    "closed_ids": [],
+    "searches": 33,
+    "fetches": 31,
+    "sources_checked": 11,
+    "notes": "Tax block and everything-else block run; 2 search_result adds; no tax postings verified open beyond those on file.",
+    "errors": [
+      "Blocked or refused fetches: Akerman, Moffa, Kaufman Rossin, GT gobiglaw, Indeed, Glassdoor, ZipRecruiter tax pages"
+    ],
+    "date": "2026-12-16",
+    "logged_at": "2026-12-16T06:52:23-05:00"
   }
 ]

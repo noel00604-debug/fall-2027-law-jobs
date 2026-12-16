@@ -19,7 +19,7 @@
     "confidence": "verified",
     "notes": "Best federal entry point in zone; state division preference and office (Miami or Fort Lauderdale) in cover letter; requires cover letter, writing sample, transcript. Contact Melissa.Innocent@usdoj.gov, 305-961-9026.",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-12-16",
     "status": "open"
   },
   {
@@ -190,7 +190,7 @@
     "confidence": "verified",
     "notes": "Posting text has an internal 'submit by July 11, 2026' line that conflicts with the Dec 17, 2026 close; contact Lorna Salomon (LornaSalomon@MiamiSAO.com) to confirm.",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-12-04",
+    "last_seen": "2026-12-16",
     "status": "open"
   },
   {
@@ -497,7 +497,7 @@
     "confidence": "verified",
     "notes": "Email resume and cover letter to Michaelle Alfred Fenelus, HR Manager, malfred@cclsmiami.org; PDF filename suggests a January 2026 posting, confirm still open.",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-12-16",
     "status": "open"
   },
   {
@@ -568,7 +568,7 @@
     "confidence": "verified",
     "notes": "Not shown on the LASBC careers page as of Nov 8, 2026; confirm with hr@legalaid.org.",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-12-16",
     "status": "open"
   },
   {
@@ -1969,6 +1969,52 @@
     "notes": "You could not open the posting from here. Search the title on Indeed to confirm hours, bar admission needs and how to apply.",
     "first_seen": "2026-12-15",
     "last_seen": "2026-12-15",
+    "status": "open"
+  },
+  {
+    "id": "direct-counsel-recruiter-client-firm-unn-junior-mid-level-tax-and-private-wealth-associate-attorn-miami",
+    "employer": "Direct Counsel (recruiter, client firm unnamed)",
+    "title": "Junior / Mid-Level Tax & Private Wealth Associate Attorney",
+    "city": "Miami",
+    "county": "Miami-Dade",
+    "remote": false,
+    "employer_type": "law_firm",
+    "practice_area": "Tax and private wealth",
+    "fit_rank": 1,
+    "level_note": "Search result says Junior / Mid-Level; the experience requirement was not visible, so the range is unconfirmed.",
+    "start_timing": null,
+    "deadline": null,
+    "posted": null,
+    "salary": null,
+    "url": "https://www.ziprecruiter.com/Jobs/Offshore-Attorney/--in-Florida",
+    "source": "web_search: tax block query on ZipRecruiter",
+    "confidence": "search_result",
+    "notes": "The listing page would not open. Check the level on ZipRecruiter before you send anything. The recruiter does not name the firm.",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "status": "open"
+  },
+  {
+    "id": "crescent-heights-junior-in-house-counsel-miami",
+    "employer": "Crescent Heights",
+    "title": "Junior In House Counsel",
+    "city": "Miami",
+    "county": "Miami-Dade",
+    "remote": false,
+    "employer_type": "in_house",
+    "practice_area": "In-house real estate",
+    "fit_rank": 2,
+    "level_note": "Title says Junior; the experience requirement was not visible.",
+    "start_timing": null,
+    "deadline": null,
+    "posted": null,
+    "salary": "$130,000 - $150,000 a year",
+    "url": "https://www.indeed.com/cmp/Crescent-Heights/jobs",
+    "source": "web_search plus Indeed company page",
+    "confidence": "search_result",
+    "notes": "The Indeed company page lists this role in Miami, FL 33137 but links no detail page. Check the requirements on Indeed before you apply.",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
     "status": "open"
   }
 ]
