@@ -379,7 +379,9 @@
     "notes": "Open until filled; email one consolidated PDF (cover letter, resume with salary history, transcript, bar proof if any, writing sample, three references) to augustin-birch_applicants@flsd.uscourts.gov with announcement number in the subject.",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-19",
-    "status": "open"
+    "status": "closed",
+    "closed_on": "2026-12-17",
+    "closed_reason": "No longer on S.D. Fla. job listings page 2026-12-17"
   },
   {
     "id": "u-s-district-court-southern-district-of-law-clerk-announcement-2026-jds-20-fort-lauderdale",
@@ -427,7 +429,9 @@
     "notes": "Email single PDF (cover letter noting Miami vs. WPB preference, resume, AO78, transcripts, writing sample) to flsd_hrmail@flsd.uscourts.gov with 'Announcement Number: 2026-JDS-21'; SDFL reposts pro se law clerk roles periodically.",
     "first_seen": "2026-11-08",
     "last_seen": "2026-11-19",
-    "status": "open"
+    "status": "closed",
+    "closed_on": "2026-12-17",
+    "closed_reason": "No longer on S.D. Fla. job listings page 2026-12-17"
   },
   {
     "id": "national-labor-relations-board-division-law-clerk-trainee-honors-law-clerk-announcement-nl27ex13-miami",
@@ -474,7 +478,7 @@
     "confidence": "verified",
     "notes": "Email cover letter, bar license copy and resume to malfred@cclsmiami.org; PDF filename suggests a September 2026 posting; Hollywood office is inside the Broward zone.",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-27",
+    "last_seen": "2026-12-17",
     "status": "open"
   },
   {
@@ -498,7 +502,9 @@
     "notes": "Email resume and cover letter to Michaelle Alfred Fenelus, HR Manager, malfred@cclsmiami.org; PDF filename suggests a January 2026 posting, confirm still open.",
     "first_seen": "2026-11-08",
     "last_seen": "2026-12-16",
-    "status": "open"
+    "status": "closed",
+    "closed_on": "2026-12-17",
+    "closed_reason": "Not on CCLS employment page 2026-12-17; only the Sept 2026 attorney posting is listed"
   },
   {
     "id": "americans-for-immigrant-justice-ai-justi-staff-attorney-anticipated-2-year-contract-term-miami",
@@ -735,7 +741,7 @@
     "confidence": "verified",
     "notes": "Locations Miami and Charlotte; EY early-careers Miami/Tax list pages render empty to scrapers, open in a browser to confirm status",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "status": "open"
   },
   {
@@ -758,7 +764,7 @@
     "confidence": "verified",
     "notes": "Offices Chicago, Miami, New York; not open to you this year (current Tax LLM students only), but if you enroll in the UM Tax LLM in 2027-28 the equivalent posting should appear around Oct 2027; Baker McKenzie Miami tax associate postings are otherwise 3+ years",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-12-15",
+    "last_seen": "2026-12-17",
     "status": "open"
   },
   {
@@ -781,7 +787,7 @@
     "confidence": "verified",
     "notes": "Position based in Miami, Dallas or Irvine; no home office; same role reposted 2026-08-12 as https://careers.lennar.com/job/755/in_house_legal_counsel_litigation and /job/756; one of the few true 0-year in-house postings in the zone",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-25",
+    "last_seen": "2026-12-17",
     "status": "open"
   },
   {
@@ -1922,7 +1928,7 @@
     "confidence": "verified",
     "notes": "Open until filled. The start is April 2027, before your May graduation, so ask the chambers whether it could move to after the bar. Email cover letter, resume, transcripts, references and a writing sample to Sanchez@flsd.uscourts.gov with subject Law Clerk Application.",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-11-26",
+    "last_seen": "2026-12-17",
     "status": "open"
   },
   {
@@ -1945,7 +1951,7 @@
     "confidence": "verified",
     "notes": "You would need 2 years of land use work, so this fits only if you have it from clerking or prior work. Send a resume and cover letter to Jessica Buchsbaum, Chief Legal Talent Officer.",
     "first_seen": "2026-12-02",
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-17",
     "status": "open"
   },
   {
@@ -2015,6 +2021,29 @@
     "notes": "The Indeed company page lists this role in Miami, FL 33137 but links no detail page. Check the requirements on Indeed before you apply.",
     "first_seen": "2026-12-16",
     "last_seen": "2026-12-16",
+    "status": "open"
+  },
+  {
+    "id": "u-s-district-court-southern-district-of-term-law-clerk-to-u-s-district-judge-beth-bloom-ann-2027-miami",
+    "employer": "U.S. District Court, Southern District of Florida",
+    "title": "Term Law Clerk to U.S. District Judge Beth Bloom (Ann. 2027-JDS-06)",
+    "city": "Miami",
+    "county": "Miami-Dade",
+    "remote": false,
+    "employer_type": "clerkship",
+    "practice_area": "Federal judicial clerkship (civil and criminal)",
+    "fit_rank": 2,
+    "level_note": "JSP 11 with 0 years of legal experience and no bar needed; court prefers top 20% of class and 2 years of post-graduation work, but upper third, law review or LLM qualifies",
+    "start_timing": "Estimated start March 2027, one-year term",
+    "deadline": null,
+    "posted": "2026-12-16",
+    "salary": "JSP 11 $79,533 (0 years), JSP 12 $95,326, JSP 13 $113,953",
+    "url": "https://www.flsd.uscourts.gov/sites/flsd/files/jobs/2027-JDS-06%20Term%20LC%20to%20Judge%20Bloom.pdf",
+    "source": "S.D. Fla. job listings page",
+    "confidence": "verified",
+    "notes": "Open until filled. The March 2027 start is before you graduate, so ask the chambers whether a later start is possible. Email cover letter, resume, law school and undergraduate transcripts, two recommendation letters and a writing sample as one PDF to bloom@flsd.uscourts.gov with subject Law Clerk Application.",
+    "first_seen": "2026-12-17",
+    "last_seen": "2026-12-17",
     "status": "open"
   }
 ]

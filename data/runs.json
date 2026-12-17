@@ -504,5 +504,24 @@
     ],
     "date": "2026-12-16",
     "logged_at": "2026-12-16T06:52:23-05:00"
+  },
+  {
+    "new_ids": [
+      "u-s-district-court-southern-district-of-term-law-clerk-to-u-s-district-judge-beth-bloom-ann-2027-miami"
+    ],
+    "closed_ids": [
+      "u-s-district-court-southern-district-of-pro-se-law-clerk-assigned-to-two-u-s-district-judges-ann-miami",
+      "u-s-district-court-southern-district-of-law-clerk-announcement-2026-jds-26-fort-lauderdale",
+      "catholic-charities-legal-services-archdi-immigration-attorney-for-vulnerable-populations-miami"
+    ],
+    "searches": 29,
+    "fetches": 25,
+    "sources_checked": 15,
+    "notes": "No new tax postings; tax hits were 3+ years. One new S.D. Fla. clerkship.",
+    "errors": [
+      "Fetch blocked: gobiglaw, lawjobs.com, indeed viewjob, PwC search, greenhouse rate limit"
+    ],
+    "date": "2026-12-17",
+    "logged_at": "2026-12-17T06:47:47-05:00"
   }
 ]
