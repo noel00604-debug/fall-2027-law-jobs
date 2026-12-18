@@ -523,5 +523,19 @@
     ],
     "date": "2026-12-17",
     "logged_at": "2026-12-17T06:47:47-05:00"
+  },
+  {
+    "new_ids": [],
+    "closed_ids": [],
+    "searches": 29,
+    "fetches": 34,
+    "sources_checked": 13,
+    "notes": "Full query bank run, nothing new in zone. IRS Honors program set to closed. 1 expired by tool. BPB joined Baker Tilly.",
+    "errors": [
+      "Akerman, EY search, Moffa, GT gobiglaw, Morgan & Morgan fetches blocked or rate limited",
+      "Cole Scott ultipro pages render empty"
+    ],
+    "date": "2026-12-18",
+    "logged_at": "2026-12-18T06:49:35-05:00"
   }
 ]

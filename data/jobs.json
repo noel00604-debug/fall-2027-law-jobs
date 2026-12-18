@@ -191,7 +191,9 @@
     "notes": "Posting text has an internal 'submit by July 11, 2026' line that conflicts with the Dec 17, 2026 close; contact Lorna Salomon (LornaSalomon@MiamiSAO.com) to confirm.",
     "first_seen": "2026-11-08",
     "last_seen": "2026-12-16",
-    "status": "open"
+    "status": "expired",
+    "closed_on": "2026-12-18",
+    "closed_reason": "application deadline passed"
   },
   {
     "id": "miami-dade-state-attorney-s-office-11th-entry-level-assistant-state-attorney-miami",
@@ -1368,7 +1370,7 @@
     "confidence": "search_result",
     "notes": "I could not open the page. Application needs cover letter, resume, two references, law school transcript and a writing sample of 5 pages or less, uploaded by the closing date. Check the closing date on the page before you apply.",
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-08",
+    "last_seen": "2026-12-18",
     "status": "open"
   },
   {
@@ -1508,7 +1510,7 @@
     "confidence": "verified",
     "notes": "The hiring firm is not named. Apply through the recruiter, Nick DeAgostino, by sending a resume. This is a clerk-first path that fits your post-bar timing.",
     "first_seen": "2026-11-11",
-    "last_seen": "2026-11-11",
+    "last_seen": "2026-12-18",
     "status": "open"
   },
   {
@@ -1928,7 +1930,7 @@
     "confidence": "verified",
     "notes": "Open until filled. The start is April 2027, before your May graduation, so ask the chambers whether it could move to after the bar. Email cover letter, resume, transcripts, references and a writing sample to Sanchez@flsd.uscourts.gov with subject Law Clerk Application.",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "open"
   },
   {
@@ -2043,7 +2045,7 @@
     "confidence": "verified",
     "notes": "Open until filled. The March 2027 start is before you graduate, so ask the chambers whether a later start is possible. Email cover letter, resume, law school and undergraduate transcripts, two recommendation letters and a writing sample as one PDF to bloom@flsd.uscourts.gov with subject Law Clerk Application.",
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "status": "open"
   }
 ]
